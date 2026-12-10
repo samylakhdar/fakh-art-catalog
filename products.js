@@ -96,6 +96,46 @@ window.FAKH_ART_DATA = {
       price: 600,
       category: "others",
       images: ["plat-four-28.jpg"]
+    },
+    {
+      id: "fait-tout-6l",
+      title: "فايت تو (Fait-tout)",
+      specs: "السعة: 6 لتر",
+      price: 1200,
+      category: "marmites",
+      images: ["fait-tout-6l.jpg"]
+    },
+    {
+      id: "qedra-28",
+      title: "قدرة فخار تقليدي",
+      specs: "المقاس: 28 سم",
+      price: 900,
+      category: "marmites",
+      images: ["qedra-28.jpg"]
+    },
+    {
+      id: "qedra-25",
+      title: "قدرة فخار تقليدي",
+      specs: "المقاس: 25 سم",
+      price: 800,
+      category: "marmites",
+      images: ["qedra-25.png"]
+    },
+    {
+      id: "marmite-grand-petit",
+      title: "مارميت فخار (كبيرة وصغيرة)",
+      specs: "الكبيرة: 950 دج | الصغيرة: 700 دج",
+      price: 950,
+      category: "marmites",
+      images: ["marmites-duo.png"]
+    },
+    {
+      id: "qedra-petite",
+      title: "قدرة صغيرة تقليدية",
+      specs: "مقاس صغير",
+      price: 450,
+      category: "marmites",
+      images: ["qedra-petite.jpg"]
     }
   ]
 };
